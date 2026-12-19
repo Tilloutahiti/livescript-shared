@@ -22315,8 +22315,15 @@
       "feed": "Planet Money",
       "processed": "2026-12-19T05:55:45.874462+00:00",
       "episode_id": "1c7bd9834228dba5"
+    },
+    "fbe3e53155da030d": {
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/b8c6b898-da60-4407-a532-db183f1d1751/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=b8c6b898-da60-4407-a532-db183f1d1751&feed=IFy3imsg&t=podcast&e=nx-s1-6078544&p=510325&d=2600&size=41627106",
+      "title": "Mike Schur on the economics of TV comedy",
+      "feed": "The Indicator (Planet Money)",
+      "processed": "2026-12-19T20:42:35.301675+00:00",
+      "episode_id": "fbe3e53155da030d"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-19T05:55:45.874504+00:00"
+  "last_updated": "2026-12-19T20:42:35.301716+00:00"
 }
