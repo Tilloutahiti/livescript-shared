@@ -1,4 +1,25 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Ep99 Why Asia's Renewables Boom Has Not Cut Emissions with Mike Thomas",
+      "published": "Mon, 21 Dec 2026 08:00:00 +0800",
+      "url": "https://op3.dev/e/https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/1951932/episodes/20147000-ep99-why-asia-s-renewables-boom-has-not-cut-emissions-with-mike-thomas.mp3",
+      "feed": "Asia Climate Finance Podcast",
+      "provider": "Asia Climate Finance",
+      "priority": 2,
+      "tags": [
+        "Gas",
+        "Inflation",
+        "MYR",
+        "PHP",
+        "Fiscal",
+        "Hormuz",
+        "CNY",
+        "Commodities"
+      ],
+      "summary": "**Summary**\nAsia Climate Finance Ep99 with energy consultant Mike Thomas reviews 2026 power-market developments and the long-term energy transition outlook. The discussion is about renewables integration, grid and regulatory constraints, and data-centre power demand. It has weak direct transmission to EM FX/rates, though it touches on gas-price volatility and power-sector investment in the Philippines and Malaysia.\n\n**Key points**\n- Asia ex-China renewables growth is offsetting demand growth but not cutting the legacy emissions base. Emissions may flatline rather than fall.\n- Thomas describes a \"wave two\" phase: the easy integration is done, and network constraints, integration costs, ancillary services and curtailment now bind. China has negative midday power prices in some provinces, and the Philippines is seeing curtailment.\n- The Philippines hosts what was envisioned as the world's largest solar-plus-battery project, at gigawatt scale. It has not spawned similar projects, for example in Malaysia, because there is no competitive energy market there. Malaysia relies on contracts, a changing system access charge and 10-15 year gas plant contracts.\n- Heavy-handed Philippine green energy auctions with 20-year contracts risk crowding out commercial and merchant projects.\n- Corporate PPAs in Asia remain mostly short term (1-5 years) because balancing costs are high and buyers can defer. Even China is shifting to shorter arrangements.\n- Information opacity on grids (Korea and others) limits investment. Data-centre demand is the main pressure for market opening.\n- Long term, Thomas expects more nuclear after 2040 because solar and wind resources run out. He is less bullish on hydrogen.\n- The Hormuz energy shock has made gas more expensive and volatile.\n\n**FX / rates implications**\n- Impact on PHP and MYR is indirect. The read-through is that regulatory and tariff uncertainty in power markets could slow infrastructure investment and data-centre FDI inflows.\n- Volatile gas prices after the Hormuz shock matter for energy-importer terms of trade and inflation in Asia.\n\n**Watch list**\n- Malaysia system access charge revisions and gas plant contract terms.\n- Philippine green energy auctions and their effect on merchant projects.\n- Regulatory reform of data-centre power access in Malaysia, Thailand and Singapore.",
+      "summarized_at": "2026-12-21T00:51:32.634242+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-19"
 }
