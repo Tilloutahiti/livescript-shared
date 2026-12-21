@@ -1,4 +1,25 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "AI and Quantum Raise the Cyber Stakes",
+      "published": "Mon, 21 Dec 2026 22:00:00 -0000",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/657d5541-8add-4a6d-a3f9-d0dc32b99bba.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "feed": "Thoughts on the Market",
+      "provider": "Morgan Stanley",
+      "priority": 3,
+      "tags": [
+        "Bitcoin",
+        "Ethereum",
+        "Crypto",
+        "Cybersecurity",
+        "AI",
+        "Quantum computing",
+        "Stablecoins",
+        "Tokenization"
+      ],
+      "summary": "**Summary**\nMorgan Stanley discusses how AI and quantum computing raise cyber risk, after an NSA warning urging faster quantum-safe upgrades was followed by a sharp Bitcoin fall. For an EM FX/rates trader this is mainly a crypto and tech-spending story, with no direct EM, Fed or dollar discussion.\n\n**Key points**\n- The NSA urged teams running sensitive US government systems to accelerate upgrades against future quantum attacks; several businesses also disclosed data breaches, one citing AI-assisted hacking.\n- Quantum computers able to break crypto encryption do not yet exist, but AI could find mathematical shortcuts that lower or remove that hurdle.\n- Bitcoin's decentralised governance could make upgrading slow; it has underperformed other cryptocurrencies, which the speaker partly attributes to this risk.\n- Ethereum and Solana are targeting early 2027 for quantum-safe upgrades. Some smaller networks already offer the option, though adoption is low.\n- Stablecoin and tokenised-asset issuers retain controls and legal recourse; some stablecoin issuers have said slow-to-migrate chains will no longer be able to host their coins.\n- Corporates need concurrent spending on technical debt, AI-driven security operations and securing AI deployments.\n- Cybersecurity spending growth is seen moving from roughly the teens to the low 20s over the next couple of years.\n\n**FX / rates implications**\n- Any EM read-through is indirect, via risk sentiment: security headlines can trigger sharp crypto moves, though the episode draws no link to FX or rates.\n\n**Watch list**\n- Ethereum and Solana upgrade progress toward early 2027 targets.\n- Bitcoin governance decisions on a quantum-safe migration, and its performance relative to other crypto.\n- Further AI-linked data breach disclosures and government guidance on post-quantum cryptography.",
+      "summarized_at": "2026-12-21T23:52:23.500766+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-22"
 }

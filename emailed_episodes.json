@@ -22371,8 +22371,15 @@
       "feed": "CNBC - The Exchange",
       "processed": "2026-12-21T21:59:35.848156+00:00",
       "episode_id": "aeee71ee4619d203"
+    },
+    "8551815de8913ecb": {
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/rss.art19.com/episodes/657d5541-8add-4a6d-a3f9-d0dc32b99bba.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "title": "AI and Quantum Raise the Cyber Stakes",
+      "feed": "Thoughts on the Market",
+      "processed": "2026-12-21T23:52:23.500766+00:00",
+      "episode_id": "8551815de8913ecb"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-21T21:59:35.848192+00:00"
+  "last_updated": "2026-12-21T23:52:23.500807+00:00"
 }
