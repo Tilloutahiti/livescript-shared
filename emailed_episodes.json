@@ -22329,8 +22329,43 @@
       "feed": "Asia Climate Finance Podcast",
       "processed": "2026-12-21T00:51:32.634242+00:00",
       "episode_id": "c6b783f6c9978d84"
+    },
+    "7bd97789ca94293f": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/7f47d2a2-94f6-4fca-a976-816993e01551/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=7f47d2a2-94f6-4fca-a976-816993e01551&feed=tc4zxWgX",
+      "title": "Micron’s AI Memory Trade, Fed Rate Hikes and Cybersecurity Stocks",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-21T19:37:12.229348+00:00",
+      "episode_id": "7bd97789ca94293f"
+    },
+    "f007345e3e83aa19": {
+      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/15fec185-7b02-4d40-8df1-b524013b0c88/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "feed": "Odd Lots (Bloomberg)",
+      "processed": "2026-12-21T19:46:41.302605+00:00",
+      "episode_id": "f007345e3e83aa19"
+    },
+    "f27515169d1d1b2f": {
+      "url": "https://www.buzzsprout.com/1662247/episodes/20305334-2027.mp3",
+      "title": "2027年全球總體經濟展望：《行至中場  佈局新章 》",
+      "feed": "Standard Chartered Money Insights",
+      "processed": "2026-12-21T19:48:54.540030+00:00",
+      "episode_id": "f27515169d1d1b2f"
+    },
+    "d2b36720b356d4f6": {
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/2bceacc4-3b02-46de-9fa0-c904eb190183/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=2bceacc4-3b02-46de-9fa0-c904eb190183&feed=IFy3imsg&t=podcast&e=nx-s1-6085623&p=510325&d=593&size=9504040",
+      "title": "Financial prepping in the era of tech outages",
+      "feed": "The Indicator (Planet Money)",
+      "processed": "2026-12-21T19:51:14.908217+00:00",
+      "episode_id": "d2b36720b356d4f6"
+    },
+    "c5e7b36f1dad08d5": {
+      "url": "https://traffic.megaphone.fm/PACIFICINVESTMENTMANAGEMENTCOMPANYLLC8926824434.mp3",
+      "title": "The Credit Market Lens: 11 Charts Worth a Thousand Words",
+      "feed": "PIMCO Pod",
+      "processed": "2026-12-21T19:53:10.562322+00:00",
+      "episode_id": "c5e7b36f1dad08d5"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-21T00:51:32.634281+00:00"
+  "last_updated": "2026-12-21T19:53:10.562376+00:00"
 }
