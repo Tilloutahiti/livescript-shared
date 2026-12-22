@@ -22413,8 +22413,15 @@
       "feed": "MERICS China Podcast",
       "processed": "2026-12-22T17:36:07.163417+00:00",
       "episode_id": "d1522d2071958108"
+    },
+    "6c87724c2bc80ad1": {
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/98dd84a4-88aa-4868-ab95-84fffcb2927a/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=98dd84a4-88aa-4868-ab95-84fffcb2927a&feed=tc4zxWgX",
+      "title": "AI Chip Controls Roil Semis, Nike-Durant Split & Gen Z Investing",
+      "feed": "CNBC - The Exchange",
+      "processed": "2026-12-22T20:08:56.656140+00:00",
+      "episode_id": "6c87724c2bc80ad1"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-22T17:36:07.163458+00:00"
+  "last_updated": "2026-12-22T20:08:56.656183+00:00"
 }
