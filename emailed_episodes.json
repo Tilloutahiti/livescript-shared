@@ -22441,8 +22441,36 @@
       "feed": "Financial Times Behind the Money (Macro)",
       "processed": "2026-12-23T06:40:51.654740+00:00",
       "episode_id": "461fca1fe67b3a99"
+    },
+    "73edcdd7f8beb277": {
+      "url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+      "title": "The Santa Suit (update)",
+      "feed": "Planet Money",
+      "processed": "2026-12-23T16:56:14.452152+00:00",
+      "episode_id": "73edcdd7f8beb277"
+    },
+    "6e836030858f23b0": {
+      "url": "https://mcdn.podbean.com/mf/web/kb3tvz6x4s4j3bi8/Podcast_12-23-26.mp3",
+      "title": "A Christmas carol of procurement proportions",
+      "feed": "McKeany-Flavell Hot Commodity Podcast",
+      "processed": "2026-12-23T16:57:22.287214+00:00",
+      "episode_id": "6e836030858f23b0"
+    },
+    "f9248058006b2c05": {
+      "url": "https://traffic.megaphone.fm/BLM8536050735.mp3",
+      "title": "State of Distressed: Judge Drain on Bankruptcy’s Balancing Act",
+      "feed": "Bloomberg FICC Focus",
+      "processed": "2026-12-23T17:00:03.061032+00:00",
+      "episode_id": "f9248058006b2c05"
+    },
+    "ff89d35446373f99": {
+      "url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d9704d14-6c47-4261-99b7-64e45d1c0592/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d9704d14-6c47-4261-99b7-64e45d1c0592&feed=IFy3imsg&t=podcast&e=nx-s1-6081278&p=510325&d=491&size=7862735",
+      "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+      "feed": "The Indicator (Planet Money)",
+      "processed": "2026-12-23T17:01:06.167157+00:00",
+      "episode_id": "ff89d35446373f99"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-23T06:40:51.654790+00:00"
+  "last_updated": "2026-12-23T17:01:06.167209+00:00"
 }
