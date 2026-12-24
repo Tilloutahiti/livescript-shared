@@ -22476,8 +22476,15 @@
       "feed": "Thoughts on the Market",
       "processed": "2026-12-23T22:19:56.858822+00:00",
       "episode_id": "56f655f8c9da9395"
+    },
+    "77fbd4b1f822fd6c": {
+      "url": "https://sphinx.acast.com/p/open/s/664394a442f6710013618119/e/6b2be67583f1f99f64a03eca/media.mp3",
+      "title": "An FT podcast pick: Try Unhedged",
+      "feed": "The Economics Show",
+      "processed": "2026-12-24T07:15:47.405184+00:00",
+      "episode_id": "77fbd4b1f822fd6c"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-23T22:19:56.858865+00:00"
+  "last_updated": "2026-12-24T07:15:47.405227+00:00"
 }

@@ -1,4 +1,27 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "An FT podcast pick: Try Unhedged",
+      "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+      "url": "https://sphinx.acast.com/p/open/s/664394a442f6710013618119/e/6b2be67583f1f99f64a03eca/media.mp3",
+      "feed": "The Economics Show",
+      "provider": "The Economist",
+      "priority": 3,
+      "tags": [
+        "JPY",
+        "USD",
+        "USDJPY",
+        "Credit",
+        "S&P 500",
+        "Nikkei 225",
+        "FTSE 100",
+        "CAC 40",
+        "AI Capex",
+        "Risk sentiment"
+      ],
+      "summary": "**Summary**\nFT Unhedged's year-end quiz, shared over the holidays on The Economics Show feed, is mostly light entertainment. The useful parts for an EM FX/rates trader are a few market datapoints on the yen, AI-linked credit stress, hyperscaler capex and 2026 equity performance.\n\n**Key points**\n- The yen is 4.6% weaker against the dollar since 10 September, when US Treasury Secretary Scott Bessent declared himself \"the house\" on the yen and invited people to bet against him.\n- Oracle CDS started 2026 at about 140bp and is now about 400bp. CoreWeave CDS is 1,160bp.\n- Goldman Sachs estimates hyperscaler capex at $8.5tn over 2026-2031, according to the quiz.\n- 2026 local-currency equity performance as of 10 December: Nikkei 225 +19%, FTSE 100 +10%, S&P 500 +6%, with France's CAC behind.\n- Nvidia shares are down about 20% since 12 November.\n- Combined Kalshi and Polymarket volume cited at $143bn for November, a record and three times August's, per Delphi Digital.\n\n**FX / rates implications**\n- USDJPY: the move since September shows official US rhetoric has not been enough to turn the yen. That matters for JPY-funded EM carry, including MXN, BRL and IDR.\n- AI credit: wider Oracle and CoreWeave spreads point to rising concern over leveraged AI spending. A broader repricing could hit risk appetite and the tech-heavy Asia complex, notably KRW and TWD, with MYR and SGD also exposed.\n- The large capex estimate supports the medium-term demand case for Asian semiconductor exporters, but funding stress is the risk to it.\n\n**Watch list**\n- Oracle and CoreWeave CDS as gauges of AI funding stress.\n- USDJPY and any further US Treasury comments on the yen.\n- Nvidia share performance as a read on sentiment towards Asia tech.",
+      "summarized_at": "2026-12-24T07:15:47.405184+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-24"
 }
