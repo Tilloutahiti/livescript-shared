@@ -22525,8 +22525,15 @@
       "feed": "Odd Lots (Bloomberg)",
       "processed": "2026-12-25T17:02:00.892527+00:00",
       "episode_id": "f63c4304f5c3d442"
+    },
+    "cac25b13d02dffb6": {
+      "url": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
+      "title": "The most economic holiday movie (Classic)",
+      "feed": "Planet Money",
+      "processed": "2026-12-25T22:18:27.315067+00:00",
+      "episode_id": "cac25b13d02dffb6"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-25T17:02:00.892576+00:00"
+  "last_updated": "2026-12-25T22:18:27.315101+00:00"
 }
