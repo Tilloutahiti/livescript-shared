@@ -22595,8 +22595,15 @@
       "feed": "CNBC - The Exchange",
       "processed": "2026-12-29T21:02:32.017519+00:00",
       "episode_id": "0230dd6818197cfa"
+    },
+    "c468e37b43c74c85": {
+      "url": "https://sphinx.acast.com/p/open/s/6478a825654260001190a7cb/e/6b25715cad7843f3895d591f/media.mp3",
+      "title": "From The Economics Show: The right way to tax the rich",
+      "feed": "Financial Times Unhedged",
+      "processed": "2026-12-29T23:00:16.964088+00:00",
+      "episode_id": "c468e37b43c74c85"
     }
   },
   "version": "4.0",
-  "last_updated": "2026-12-29T21:02:32.017558+00:00"
+  "last_updated": "2026-12-29T23:00:16.964129+00:00"
 }
