@@ -1,4 +1,27 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "AI Spending, Cuba Strikes and Oil Risk: 2027 Market Outlook",
+      "published": "Tue, 29 Dec 2026 19:36:01 +0000",
+      "url": "https://dts.podtrac.com/redirect.mp3/cnbc.simplecastaudio.com/6238655f-ae42-419d-a14c-edccbf577d8e/episodes/61770b13-8b08-482c-b6ad-f374cb83fe60/audio/128/default.mp3?aid=rss_feed&awCollectionId=6238655f-ae42-419d-a14c-edccbf577d8e&awEpisodeId=61770b13-8b08-482c-b6ad-f374cb83fe60&feed=tc4zxWgX",
+      "feed": "CNBC - The Exchange",
+      "provider": "CNBC",
+      "priority": 4,
+      "tags": [
+        "Fed",
+        "UST 10y",
+        "Brent",
+        "WTI",
+        "Oil",
+        "Geopolitics",
+        "Risk sentiment",
+        "S&P 500",
+        "Credit",
+        "Inflation"
+      ],
+      "summary": "**Summary**\nCNBC flags three 2027 risks: debt-funded AI capex, a possible return to $100 oil, and US strikes on Cuba. With yields cited around 5% and the Fed still in a tightening cycle, oil and US rates are the main EM channels.\n\n**Key points**\n- Bob McNally (Rapidan) sees oil potentially back above $100: Iran and Russia/Ukraine conflicts are far from over, confirmed Gulf hits are up 50% since November, and Gulf flows depend on US military support.\n- He says the market is too optimistic, with thin holiday volumes and relatively bearish WTI speculative positioning.\n- Larry Adam (Raymond James) thinks the next Fed hike could be the cycle's last, with inflation decelerating; S&P 500 target 8500.\n- Capex estimates for five AI hyperscalers rose by about $800bn this year to nearly $1.9tn. Amazon free cash flow is -$42bn and debt reliance is rising.\n- US strikes hit Cuban weapons; Congressional Democrats dispute any imminent threat. Officials cite drones and Iranian links, not confirmed.\n\n**FX / rates implications**\n- An oil spike would pressure importers INR, PHP, THB, KRW and IDR, complicating RBI, BSP and BI policy; COP and BRL are relative beneficiaries.\n- A clear Fed end-of-hiking signal would likely soften USD and UST yields, supporting EM carry and duration.\n- AI capex doubts or financing stress are a risk for KRW and TWD via semiconductor exposure, and for broader risk appetite.\n- Cuba looks mainly a geopolitical headline risk; no direct LATAM FX move is cited.\n\n**Watch list**\n- FOMC around January 27 and mid-March, especially Chair Warsh's guidance.\n- Gulf shipping attacks, US naval support and Iran escalation.\n- Ukrainian disruption of Russian crude supply.\n- Congressional and UN fallout over Cuba.\n- AI debt issuance, data-center buildout and a potential OpenAI IPO.",
+      "summarized_at": "2026-12-29T21:02:32.017519+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-29"
 }
