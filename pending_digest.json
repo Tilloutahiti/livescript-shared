@@ -1,4 +1,23 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "Documentarian Hao Wu on “TikTok Never Dies”: The Ban, the Court, and America’s China Panic",
+      "published": "Tue, 29 Dec 2026 16:00:00 -0000",
+      "url": "https://rss.art19.com/episodes/49367444-2f2a-4eab-97b1-71fee03815eb.mp3?rss_browser=BAhJIg9mZWVkcGFyc2VyBjoGRVQ%3D--6249cc52a45c5995843f2b1fcedbd2955c2d7057",
+      "feed": "Sinica Podcast (China)",
+      "provider": "Kaiser Kuo",
+      "priority": 2,
+      "tags": [
+        "China",
+        "US-China",
+        "Trade",
+        "Geopolitics",
+        "Tech Regulation",
+        "Export Controls"
+      ],
+      "summary": "**Summary**\nDocumentarian Hao Wu discusses his film on the US TikTok ban, the creators who challenged it and the deal that kept the app running. It is mainly about US law, free speech and China anxiety, with limited market content. The trader-relevant angle is how a national-security dispute became a bargaining item in US-China trade talks.\n\n**Key points**\n- The Supreme Court ruled 9-0 against the creators' First Amendment challenge in January 2025. TikTok went dark for about 12 hours, then returned, followed by roughly a year of extensions.\n- Wu says TikTok became one of the most important topics for Trump during trade negotiations last October, and Trump pushed Scott Bessent to finalize a deal with China.\n- The joint venture closed in January 2026. US data sits on Oracle servers, owners include Oracle, Silver Lake and Emirati fund MGX, and ByteDance keeps about 20%.\n- Wu notes one view that operations resemble the earlier Project Texas proposal, with ownership the main change. Another is that US owners can now be held accountable.\n- The discussion frames hostility to China as persistent across the Trump, Biden and Trump administrations, citing the TikTok ban, the 2023 spy balloon and the current Jensen Huang affair.\n\n**FX / rates implications**\n- No direct FX or rates catalyst. The read-through for CNY/CNH and EM Asia is background political risk: tech and security disputes can become part of wider US-China trade bargaining.\n- The TikTok settlement shows such a dispute can end in a negotiated ownership structure, though the episode does not suggest broader US-China tensions have eased.\n\n**Watch list**\n- The Jensen Huang affair and its export-control questions, described as still under investigation. It is a potential source of US-China tech friction relevant to Asia risk sentiment.",
+      "summarized_at": "2026-12-30T02:23:33.014159+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-30"
 }
