@@ -1,4 +1,26 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "title": "An FT podcast pick: try The Story of Money",
+      "published": "Thu, 31 Dec 2026 05:00:00 GMT",
+      "url": "https://sphinx.acast.com/p/open/s/664394a442f6710013618119/e/6b327d40d4fce3750438a5c1/media.mp3",
+      "feed": "The Economics Show",
+      "provider": "The Economist",
+      "priority": 2,
+      "tags": [
+        "USD",
+        "GBP",
+        "Gold",
+        "IMF",
+        "World Bank",
+        "Capital Flows",
+        "Global Imbalances",
+        "FX Regimes",
+        "Trade"
+      ],
+      "summary": "**Summary**\nAn FT The Story of Money episode with Ed Conway on the 1944 Bretton Woods conference, which put the USD at the centre of a fixed exchange-rate system and created the IMF and World Bank. It is mainly history, but its core dispute over who should adjust to trade imbalances still informs US policy thinking.\n\n**Key points**\n- Keynes proposed a clearing union with its own currency, bancor, penalising both deficit and surplus countries.\n- Harry Dexter White's plan largely prevailed: currencies fixed against a gold-convertible anchor, effectively the USD, plus a stabilisation fund (later the IMF) and a reconstruction bank.\n- The US, then the dominant surplus economy, faced no comparable obligation to adjust.\n- Regulating capital flows was a key element, opposed by American bankers.\n- The Soviet Union secured a larger IMF quota and other concessions but never signed.\n- Britain's later US loan required early sterling convertibility, setting up decades of economic crises.\n- The fixed-rate system lasted about 25 years and was breaking down by the early 1970s.\n\n**FX / rates implications**\n- Gillian Tett reports that some in the Trump administration, including Jamieson Greer, admire Keynes's thinking on imbalances and look to this history when shaping policy.\n- Inference for the book: a policy focus on surplus-country adjustment is relevant to CNY and potentially to other Asian surplus currencies. The episode names China as today's surplus example but makes no currency forecast.\n\n**Watch list**\n- US trade and currency rhetoric invoking surplus-country adjustment, particularly toward China.",
+      "summarized_at": "2026-12-31T07:30:05.010349+00:00"
+    }
+  ],
   "last_digest_date": "2026-12-31"
 }
