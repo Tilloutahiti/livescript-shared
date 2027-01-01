@@ -1,27 +1,4 @@
 {
-  "episodes": [
-    {
-      "title": "The Odd Lots 2026 AMA Episode",
-      "published": "Fri, 01 Jan 2027 09:00:00 +0000",
-      "url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/8336609b-08ab-4c38-956a-b530012d52a6/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-      "feed": "Odd Lots (Bloomberg)",
-      "provider": "Bloomberg",
-      "priority": 3,
-      "tags": [
-        "Brent",
-        "China",
-        "UST",
-        "Fiscal",
-        "Fed",
-        "COP",
-        "BanRep",
-        "ARS",
-        "Private Credit",
-        "Inflation"
-      ],
-      "summary": "**Summary**\nOdd Lots' year-end listener AMA is mostly non-market chat, but it touches the 2026 oil shock that underdelivered, US debt and term premium, LatAm central bank credibility and an Argentina recession remark. The value for EM FX/rates is in these short macro asides rather than new data.\n\n**Key points**\n- Hosts' pick for the most overhyped 2026 story: the Iran war and Strait of Hormuz closure. Oil spiked less than many expected and has since been falling.\n- Suggested buffers were China drawing on its strategic reserves and pipelines adjusting quickly; this was offered tentatively.\n- One host sees investors getting somewhat nervous about US debt, visible in a term premium that has risen in recent years. Debt crises can arrive suddenly, often with a catalyst such as slowing growth.\n- Colombia's central bank and regional peers were cited, from memory, as early to treat post-COVID inflation as non-transitory.\n- A host asked whether Argentina had entered a recession this week; no figures were given.\n- AI-linked and private credit risk is increasingly landing on insurers' balance sheets.\n\n**FX / rates implications**\n- Oil: the muted, fading spike is a relief channel for importers (INR, PHP, THB, KRW), and a thinner terms-of-trade support for COP and BRL.\n- US fiscal: further term premium widening would pressure long-end EM rates and high-carry FX via higher UST yields, even without a Fed repricing.\n- China: if reserve use helped cap crude, the extent of any restocking matters for the oil path and Asian importers.\n- ARS: verify the recession remark against official data before trading on it.\n\n**Watch list**\n- Brent and Strait of Hormuz developments into 2027.\n- China strategic reserve behaviour.\n- US term premium and long-end UST yields, especially if growth slows.\n- Argentina activity/GDP data.\n- Private credit exposure at insurers.",
-      "summarized_at": "2027-01-01T17:49:33.977014+00:00"
-    }
-  ],
-  "last_digest_date": "2027-01-01"
+  "episodes": [],
+  "last_digest_date": "2027-01-02"
 }
